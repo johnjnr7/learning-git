@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-family: Tahoma;
+    text-align: center;
+    font-size: 50px;
+    color: rgb(42, 111, 237);
+    margin-top: 30px;
+    margin-bottom: 70px;
+    line-height: 0.1;
+    
+}
+.svg{
+    fill: blue;
+}
+body{
+    background-color: rgb(245, 245, 245);
+}
+p{
+    text-align: center;
+    font-size: 25px;
+    margin-top: -10px;
+    margin-right: 40px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    font-family: Arial;
+}
+
+#sub-head{
+    margin-left: 30px;
+}
+
+
+.description{
+    border-top: 20px;
+    background-color: white;
+    border-top: 300px;
+    height: 26em;
+    max-width: 450px;
+    width: 100%;
+    margin-top: 1px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 30px;
+    border-top: 290px;
+    box-shadow: 4px 4px rgba(0, 0, 0, 0.5);
+}
+div input{
+    height: 60px;
+    width: 410px;
+    align-items: center;
+    padding-left: 10px;
+    margin-top: 30px;
+    margin-left: 15px;
+    margin-right: 15px;
+    border: 0.1px solid rgb(42, 111, 237);
+    border-radius: 10px;
+    text-align: left;
+    color: black;
+    font-size: 21px;
+    font-family: Tahoma;
+    outline-color: rgb(42, 111, 237);
+}
+button{
+    width: 420px;
+    height: 50px;
+    margin-left: 15px;
+    margin-top: 20px;
+    background-color: rgb(42, 111, 237);
+    color: white;
+    text-transform: bolder;
+    font-size: 20px;
+    font-family: Arial;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+}
+
+
+.password{
+    font-size: 20px;
+    padding-top: 10px;
+    padding-bottom: 90px;
+    margin-top: 8px;
+    text-decoration: none;
+    font-family: Tahoma;
+    color: rgb(42, 111, 237);
+}
+
+a{
+    text-decoration: normal;
+    padding-left: 160px;
+    line-height: 4;
+    font-family: Tahoma;
+    font-size: 15px;
+    color: rgb(42, 111, 237);
+    text-decoration: none;
+}
+hr{
+    width: 93%;
+    color:bisque;
+}
+a:hover{
+    text-decoration: underline;
+    font-size: 15px;
+}
+.green-btn{
+    width: 50%;
+    background-color: rgb(70, 187, 70);
+    margin-left: 120px;
+    justify-content: center;
+    height: 50px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(93, 131, 200);
+}
+
+ .green-btn:hover{
+    background-color: rgb(25, 173, 25);
+}
